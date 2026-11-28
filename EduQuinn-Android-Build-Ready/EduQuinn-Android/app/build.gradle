@@ -18,7 +18,7 @@ android {
         // time you need to upload a new build, including just to replace a
         // closed-testing release while chasing down a fix.
         versionCode 27
-        versionName "1.7.2"
+        versionName "1.7.3"
     }
 
     signingConfigs {
